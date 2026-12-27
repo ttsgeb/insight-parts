@@ -6,6 +6,9 @@ xR_B material is 2mm mild steel
 xR_A material is 1.5mm mild steel  
 
 ## Reference Photos
+### Assembly of Included Parts  
+![Assembly Illustration](./Photos/Assembly.png)  
+
 ### FR_A  
 ![FR_A Photograph](./Photos/FR_A.jpg)  
 
