@@ -2,7 +2,8 @@
 
 This one is a bit complex, as it's wild with bends and there are inserts.  I'll try to document it to some meaningful extent.
 
-All sheet materials are 2mm mild steel
+xR_B material is 2mm mild steel
+xR_A material is 1.5mm mild steel
 
 ## Reference Photos
 ### FR_A  
